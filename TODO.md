@@ -14,7 +14,7 @@ much a real user would feel its absence.
 ## Reproducible build
 
 - [ ] Add a `build.sh` that regenerates the TTFs from `sources/Academmunicons.vfj`
-      (documents the FontLab dependency; VFJ needs FontLab to edit)
+  (documents the FontLab dependency; VFJ needs FontLab to edit)
 - [ ] Once a build exists, have CI build fonts and deploy the Jekyll site to GitHub Pages
 
 ## Coverage

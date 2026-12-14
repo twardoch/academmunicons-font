@@ -5,6 +5,7 @@ All notable changes to this project are documented here.
 ## [Unreleased]
 
 ### Added
+
 - CI workflow (`.github/workflows/ci.yml`) that parses every shipped font with
   fontTools on each push, so a malformed font never reaches a release.
 - README "Use it on the web" section with a working `@font-face` snippet and the
@@ -12,12 +13,14 @@ All notable changes to this project are documented here.
 - Project icon at `docs/assets/icon.png` (monochrome line illustration).
 
 ### Changed
+
 - `.gitignore` now excludes the generated `llms.txt` codebase snapshot.
 - Rewrote `TODO.md` from a 100-item wishlist into a short, honest backlog.
 
 ## [200415] - 2020-04-15
 
 ### Initial Release
+
 - Variable OpenType TT font with Weight (`wght`) axis from no border to reversed
   and Italic (`ital`) axis switching between circular and rounded-square borders.
 - Traditional static OpenType TT fonts (Round and Square families).

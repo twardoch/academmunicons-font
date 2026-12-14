@@ -1,28 +1,22 @@
 name: CI
-
 # Validate that every shipped font file is a parseable, well-formed
 # OpenType/TrueType binary. The fonts are the product, so a font that
 # fontTools cannot open is a release blocker.
-
 on:
   push:
     branches: [master, main]
   pull_request:
   workflow_dispatch:
-
 jobs:
   validate-fonts:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Install fontTools
         run: python -m pip install --upgrade "fonttools>=4.50"
-
       - name: Parse every font with fontTools
         run: |
           python - <<'PY'
